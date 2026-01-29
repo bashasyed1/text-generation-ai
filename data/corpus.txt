@@ -1,0 +1,4 @@
+Artificial intelligence is transforming the world.
+Generative AI can create text, images, and music.
+Machine learning enables systems to learn from data.
+Python is widely used for AI development.
